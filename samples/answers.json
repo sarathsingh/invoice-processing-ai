@@ -1,0 +1,910 @@
+[
+  {
+    "file": "invoice_01.pdf",
+    "scanned": false,
+    "expected_issues": [],
+    "invoice": {
+      "supplier_name": "Bluepeak Office Supplies",
+      "invoice_number": "BL-2026000",
+      "invoice_date": "2026-03-02",
+      "due_date": "2026-04-01",
+      "currency": "INR",
+      "line_items": [
+        {
+          "description": "Wireless keyboard",
+          "quantity": 18,
+          "unit_price": 45.75,
+          "amount": 823.5
+        },
+        {
+          "description": "Monthly equipment rental",
+          "quantity": 4,
+          "unit_price": 310.0,
+          "amount": 1240.0
+        },
+        {
+          "description": "A4 paper, box of 5 reams",
+          "quantity": 12,
+          "unit_price": 24.5,
+          "amount": 294.0
+        },
+        {
+          "description": "Safety gloves, pair",
+          "quantity": 19,
+          "unit_price": 7.35,
+          "amount": 139.65
+        }
+      ],
+      "subtotal": 2497.15,
+      "tax_rate_percent": 18,
+      "tax_amount": 449.49,
+      "total": 2946.64
+    }
+  },
+  {
+    "file": "invoice_02.pdf",
+    "scanned": false,
+    "expected_issues": [],
+    "invoice": {
+      "supplier_name": "Northwind Harbour Logistics",
+      "invoice_number": "NO-2026037",
+      "invoice_date": "2026-03-11",
+      "due_date": "2026-04-10",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Label printer",
+          "quantity": 2,
+          "unit_price": 158.6,
+          "amount": 317.2
+        },
+        {
+          "description": "Pallet delivery, zone 2",
+          "quantity": 3,
+          "unit_price": 132.4,
+          "amount": 397.2
+        }
+      ],
+      "subtotal": 714.4,
+      "tax_rate_percent": 8,
+      "tax_amount": 57.15,
+      "total": 771.55
+    }
+  },
+  {
+    "file": "invoice_03.pdf",
+    "scanned": false,
+    "expected_issues": [],
+    "invoice": {
+      "supplier_name": "Falkenried Werkzeuge GmbH",
+      "invoice_number": "FA-2026074",
+      "invoice_date": "2026-03-20",
+      "due_date": "2026-04-19",
+      "currency": "EUR",
+      "line_items": [
+        {
+          "description": "Monthly equipment rental",
+          "quantity": 14,
+          "unit_price": 310.0,
+          "amount": 4340.0
+        },
+        {
+          "description": "Ergonomic desk chair",
+          "quantity": 2,
+          "unit_price": 189.0,
+          "amount": 378.0
+        },
+        {
+          "description": "Pallet delivery, zone 2",
+          "quantity": 19,
+          "unit_price": 132.4,
+          "amount": 2515.6
+        },
+        {
+          "description": "A4 paper, box of 5 reams",
+          "quantity": 4,
+          "unit_price": 24.5,
+          "amount": 98.0
+        },
+        {
+          "description": "Cordless drill set",
+          "quantity": 8,
+          "unit_price": 96.9,
+          "amount": 775.2
+        }
+      ],
+      "subtotal": 8106.8,
+      "tax_rate_percent": 19,
+      "tax_amount": 1540.29,
+      "total": 9647.09
+    }
+  },
+  {
+    "file": "invoice_04.pdf",
+    "scanned": false,
+    "expected_issues": [],
+    "invoice": {
+      "supplier_name": "Tamarind Lane Catering",
+      "invoice_number": "TA-2026111",
+      "invoice_date": "2026-03-29",
+      "due_date": "2026-04-28",
+      "currency": "SGD",
+      "line_items": [
+        {
+          "description": "Storage crate, 60 litre",
+          "quantity": 2,
+          "unit_price": 21.15,
+          "amount": 42.3
+        },
+        {
+          "description": "Monthly equipment rental",
+          "quantity": 8,
+          "unit_price": 310.0,
+          "amount": 2480.0
+        }
+      ],
+      "subtotal": 2522.3,
+      "tax_rate_percent": 9,
+      "tax_amount": 227.01,
+      "total": 2749.31
+    }
+  },
+  {
+    "file": "invoice_05.pdf",
+    "scanned": false,
+    "expected_issues": [],
+    "invoice": {
+      "supplier_name": "Copperfield & Rye Ltd",
+      "invoice_number": "CO-2026148",
+      "invoice_date": "2026-04-07",
+      "due_date": "2026-05-07",
+      "currency": "GBP",
+      "line_items": [
+        {
+          "description": "Label printer",
+          "quantity": 10,
+          "unit_price": 158.6,
+          "amount": 1586.0
+        },
+        {
+          "description": "Wireless keyboard",
+          "quantity": 14,
+          "unit_price": 45.75,
+          "amount": 640.5
+        }
+      ],
+      "subtotal": 2226.5,
+      "tax_rate_percent": 20,
+      "tax_amount": 445.3,
+      "total": 2671.8
+    }
+  },
+  {
+    "file": "invoice_06.pdf",
+    "scanned": false,
+    "expected_issues": [],
+    "invoice": {
+      "supplier_name": "Bluepeak Office Supplies",
+      "invoice_number": "BL-2026185",
+      "invoice_date": "2026-04-16",
+      "due_date": "2026-05-16",
+      "currency": "INR",
+      "line_items": [
+        {
+          "description": "Label printer",
+          "quantity": 18,
+          "unit_price": 158.6,
+          "amount": 2854.8
+        },
+        {
+          "description": "Ergonomic desk chair",
+          "quantity": 22,
+          "unit_price": 189.0,
+          "amount": 4158.0
+        },
+        {
+          "description": "Cordless drill set",
+          "quantity": 6,
+          "unit_price": 96.9,
+          "amount": 581.4
+        }
+      ],
+      "subtotal": 7594.2,
+      "tax_rate_percent": 18,
+      "tax_amount": 1366.96,
+      "total": 8961.16
+    }
+  },
+  {
+    "file": "invoice_07.pdf",
+    "scanned": false,
+    "expected_issues": [],
+    "invoice": {
+      "supplier_name": "Northwind Harbour Logistics",
+      "invoice_number": "NO-2026222",
+      "invoice_date": "2026-04-25",
+      "due_date": "2026-05-25",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Storage crate, 60 litre",
+          "quantity": 12,
+          "unit_price": 21.15,
+          "amount": 253.8
+        },
+        {
+          "description": "Pallet delivery, zone 2",
+          "quantity": 4,
+          "unit_price": 132.4,
+          "amount": 529.6
+        }
+      ],
+      "subtotal": 783.4,
+      "tax_rate_percent": 8,
+      "tax_amount": 62.67,
+      "total": 846.07
+    }
+  },
+  {
+    "file": "invoice_08.pdf",
+    "scanned": false,
+    "expected_issues": [],
+    "invoice": {
+      "supplier_name": "Falkenried Werkzeuge GmbH",
+      "invoice_number": "FA-2026259",
+      "invoice_date": "2026-05-04",
+      "due_date": "2026-06-03",
+      "currency": "EUR",
+      "line_items": [
+        {
+          "description": "Storage crate, 60 litre",
+          "quantity": 20,
+          "unit_price": 21.15,
+          "amount": 423.0
+        },
+        {
+          "description": "A4 paper, box of 5 reams",
+          "quantity": 7,
+          "unit_price": 24.5,
+          "amount": 171.5
+        }
+      ],
+      "subtotal": 594.5,
+      "tax_rate_percent": 19,
+      "tax_amount": 112.95,
+      "total": 707.45
+    }
+  },
+  {
+    "file": "invoice_09.pdf",
+    "scanned": false,
+    "expected_issues": [],
+    "invoice": {
+      "supplier_name": "Tamarind Lane Catering",
+      "invoice_number": "TA-2026296",
+      "invoice_date": "2026-05-13",
+      "due_date": "2026-06-12",
+      "currency": "SGD",
+      "line_items": [
+        {
+          "description": "Label printer",
+          "quantity": 15,
+          "unit_price": 158.6,
+          "amount": 2379.0
+        },
+        {
+          "description": "Monthly equipment rental",
+          "quantity": 12,
+          "unit_price": 310.0,
+          "amount": 3720.0
+        },
+        {
+          "description": "Team lunch, per person",
+          "quantity": 10,
+          "unit_price": 18.25,
+          "amount": 182.5
+        },
+        {
+          "description": "Pallet delivery, zone 2",
+          "quantity": 8,
+          "unit_price": 132.4,
+          "amount": 1059.2
+        },
+        {
+          "description": "Cordless drill set",
+          "quantity": 6,
+          "unit_price": 96.9,
+          "amount": 581.4
+        }
+      ],
+      "subtotal": 7922.1,
+      "tax_rate_percent": 9,
+      "tax_amount": 712.99,
+      "total": 8635.09
+    }
+  },
+  {
+    "file": "invoice_10.pdf",
+    "scanned": false,
+    "expected_issues": [],
+    "invoice": {
+      "supplier_name": "Copperfield & Rye Ltd",
+      "invoice_number": "CO-2026333",
+      "invoice_date": "2026-05-22",
+      "due_date": "2026-06-21",
+      "currency": "GBP",
+      "line_items": [
+        {
+          "description": "Ergonomic desk chair",
+          "quantity": 11,
+          "unit_price": 189.0,
+          "amount": 2079.0
+        },
+        {
+          "description": "Cordless drill set",
+          "quantity": 24,
+          "unit_price": 96.9,
+          "amount": 2325.6
+        },
+        {
+          "description": "Safety gloves, pair",
+          "quantity": 15,
+          "unit_price": 7.35,
+          "amount": 110.25
+        }
+      ],
+      "subtotal": 4514.85,
+      "tax_rate_percent": 20,
+      "tax_amount": 902.97,
+      "total": 5417.82
+    }
+  },
+  {
+    "file": "invoice_11.jpg",
+    "scanned": true,
+    "expected_issues": [],
+    "invoice": {
+      "supplier_name": "Bluepeak Office Supplies",
+      "invoice_number": "BL-2026370",
+      "invoice_date": "2026-05-31",
+      "due_date": "2026-06-30",
+      "currency": "INR",
+      "line_items": [
+        {
+          "description": "Storage crate, 60 litre",
+          "quantity": 14,
+          "unit_price": 21.15,
+          "amount": 296.1
+        },
+        {
+          "description": "Ergonomic desk chair",
+          "quantity": 6,
+          "unit_price": 189.0,
+          "amount": 1134.0
+        },
+        {
+          "description": "Label printer",
+          "quantity": 11,
+          "unit_price": 158.6,
+          "amount": 1744.6
+        },
+        {
+          "description": "Cordless drill set",
+          "quantity": 5,
+          "unit_price": 96.9,
+          "amount": 484.5
+        }
+      ],
+      "subtotal": 3659.2,
+      "tax_rate_percent": 18,
+      "tax_amount": 658.66,
+      "total": 4317.86
+    }
+  },
+  {
+    "file": "invoice_12.jpg",
+    "scanned": true,
+    "expected_issues": [],
+    "invoice": {
+      "supplier_name": "Northwind Harbour Logistics",
+      "invoice_number": "NO-2026407",
+      "invoice_date": "2026-06-09",
+      "due_date": "2026-07-09",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Pallet delivery, zone 2",
+          "quantity": 4,
+          "unit_price": 132.4,
+          "amount": 529.6
+        },
+        {
+          "description": "Storage crate, 60 litre",
+          "quantity": 11,
+          "unit_price": 21.15,
+          "amount": 232.65
+        },
+        {
+          "description": "Safety gloves, pair",
+          "quantity": 5,
+          "unit_price": 7.35,
+          "amount": 36.75
+        }
+      ],
+      "subtotal": 799.0,
+      "tax_rate_percent": 8,
+      "tax_amount": 63.92,
+      "total": 862.92
+    }
+  },
+  {
+    "file": "invoice_13.jpg",
+    "scanned": true,
+    "expected_issues": [],
+    "invoice": {
+      "supplier_name": "Falkenried Werkzeuge GmbH",
+      "invoice_number": "FA-2026444",
+      "invoice_date": "2026-06-18",
+      "due_date": "2026-07-18",
+      "currency": "EUR",
+      "line_items": [
+        {
+          "description": "Monthly equipment rental",
+          "quantity": 19,
+          "unit_price": 310.0,
+          "amount": 5890.0
+        },
+        {
+          "description": "A4 paper, box of 5 reams",
+          "quantity": 17,
+          "unit_price": 24.5,
+          "amount": 416.5
+        },
+        {
+          "description": "Ergonomic desk chair",
+          "quantity": 7,
+          "unit_price": 189.0,
+          "amount": 1323.0
+        },
+        {
+          "description": "Cordless drill set",
+          "quantity": 13,
+          "unit_price": 96.9,
+          "amount": 1259.7
+        },
+        {
+          "description": "Wireless keyboard",
+          "quantity": 21,
+          "unit_price": 45.75,
+          "amount": 960.75
+        }
+      ],
+      "subtotal": 9849.95,
+      "tax_rate_percent": 19,
+      "tax_amount": 1871.49,
+      "total": 11721.44
+    }
+  },
+  {
+    "file": "invoice_14.jpg",
+    "scanned": true,
+    "expected_issues": [],
+    "invoice": {
+      "supplier_name": "Tamarind Lane Catering",
+      "invoice_number": "TA-2026481",
+      "invoice_date": "2026-06-27",
+      "due_date": "2026-07-27",
+      "currency": "SGD",
+      "line_items": [
+        {
+          "description": "Pallet delivery, zone 2",
+          "quantity": 4,
+          "unit_price": 132.4,
+          "amount": 529.6
+        },
+        {
+          "description": "Monthly equipment rental",
+          "quantity": 9,
+          "unit_price": 310.0,
+          "amount": 2790.0
+        },
+        {
+          "description": "Storage crate, 60 litre",
+          "quantity": 10,
+          "unit_price": 21.15,
+          "amount": 211.5
+        }
+      ],
+      "subtotal": 3531.1,
+      "tax_rate_percent": 9,
+      "tax_amount": 317.8,
+      "total": 3848.9
+    }
+  },
+  {
+    "file": "invoice_15.pdf",
+    "scanned": false,
+    "expected_issues": [
+      "total_mismatch"
+    ],
+    "invoice": {
+      "supplier_name": "Copperfield & Rye Ltd",
+      "invoice_number": "CO-2026518",
+      "invoice_date": "2026-07-06",
+      "due_date": "2026-08-05",
+      "currency": "GBP",
+      "line_items": [
+        {
+          "description": "Team lunch, per person",
+          "quantity": 11,
+          "unit_price": 18.25,
+          "amount": 200.75
+        },
+        {
+          "description": "Ergonomic desk chair",
+          "quantity": 11,
+          "unit_price": 189.0,
+          "amount": 2079.0
+        }
+      ],
+      "subtotal": 2279.75,
+      "tax_rate_percent": 20,
+      "tax_amount": 455.95,
+      "total": 2835.7
+    }
+  },
+  {
+    "file": "invoice_16.pdf",
+    "scanned": false,
+    "expected_issues": [
+      "total_mismatch"
+    ],
+    "invoice": {
+      "supplier_name": "Bluepeak Office Supplies",
+      "invoice_number": "BL-2026555",
+      "invoice_date": "2026-07-15",
+      "due_date": "2026-08-14",
+      "currency": "INR",
+      "line_items": [
+        {
+          "description": "Storage crate, 60 litre",
+          "quantity": 12,
+          "unit_price": 21.15,
+          "amount": 253.8
+        },
+        {
+          "description": "Ergonomic desk chair",
+          "quantity": 6,
+          "unit_price": 189.0,
+          "amount": 1134.0
+        },
+        {
+          "description": "Pallet delivery, zone 2",
+          "quantity": 2,
+          "unit_price": 132.4,
+          "amount": 264.8
+        }
+      ],
+      "subtotal": 1652.6,
+      "tax_rate_percent": 18,
+      "tax_amount": 297.47,
+      "total": 1904.57
+    }
+  },
+  {
+    "file": "invoice_17.jpg",
+    "scanned": true,
+    "expected_issues": [
+      "total_mismatch"
+    ],
+    "invoice": {
+      "supplier_name": "Northwind Harbour Logistics",
+      "invoice_number": "NO-2026592",
+      "invoice_date": "2026-07-24",
+      "due_date": "2026-08-23",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Label printer",
+          "quantity": 11,
+          "unit_price": 158.6,
+          "amount": 1744.6
+        },
+        {
+          "description": "A4 paper, box of 5 reams",
+          "quantity": 7,
+          "unit_price": 24.5,
+          "amount": 171.5
+        },
+        {
+          "description": "Team lunch, per person",
+          "quantity": 15,
+          "unit_price": 18.25,
+          "amount": 273.75
+        },
+        {
+          "description": "Ergonomic desk chair",
+          "quantity": 11,
+          "unit_price": 189.0,
+          "amount": 2079.0
+        },
+        {
+          "description": "Wireless keyboard",
+          "quantity": 15,
+          "unit_price": 45.75,
+          "amount": 686.25
+        }
+      ],
+      "subtotal": 4955.1,
+      "tax_rate_percent": 8,
+      "tax_amount": 396.41,
+      "total": 5360.51
+    }
+  },
+  {
+    "file": "invoice_18.pdf",
+    "scanned": false,
+    "expected_issues": [
+      "line_math"
+    ],
+    "invoice": {
+      "supplier_name": "Falkenried Werkzeuge GmbH",
+      "invoice_number": "FA-2026629",
+      "invoice_date": "2026-08-02",
+      "due_date": "2026-09-01",
+      "currency": "EUR",
+      "line_items": [
+        {
+          "description": "Wireless keyboard",
+          "quantity": 12,
+          "unit_price": 45.75,
+          "amount": 579.0
+        },
+        {
+          "description": "Pallet delivery, zone 2",
+          "quantity": 12,
+          "unit_price": 132.4,
+          "amount": 1588.8
+        },
+        {
+          "description": "Storage crate, 60 litre",
+          "quantity": 8,
+          "unit_price": 21.15,
+          "amount": 169.2
+        },
+        {
+          "description": "Safety gloves, pair",
+          "quantity": 18,
+          "unit_price": 7.35,
+          "amount": 132.3
+        }
+      ],
+      "subtotal": 2469.3,
+      "tax_rate_percent": 19,
+      "tax_amount": 469.17,
+      "total": 2938.47
+    }
+  },
+  {
+    "file": "invoice_19.pdf",
+    "scanned": false,
+    "expected_issues": [
+      "line_math"
+    ],
+    "invoice": {
+      "supplier_name": "Tamarind Lane Catering",
+      "invoice_number": "TA-2026666",
+      "invoice_date": "2026-08-11",
+      "due_date": "2026-09-10",
+      "currency": "SGD",
+      "line_items": [
+        {
+          "description": "Monthly equipment rental",
+          "quantity": 7,
+          "unit_price": 310.0,
+          "amount": 2200.0
+        },
+        {
+          "description": "Ergonomic desk chair",
+          "quantity": 13,
+          "unit_price": 189.0,
+          "amount": 2457.0
+        },
+        {
+          "description": "Safety gloves, pair",
+          "quantity": 20,
+          "unit_price": 7.35,
+          "amount": 147.0
+        }
+      ],
+      "subtotal": 4804.0,
+      "tax_rate_percent": 9,
+      "tax_amount": 432.36,
+      "total": 5236.36
+    }
+  },
+  {
+    "file": "invoice_20.pdf",
+    "scanned": false,
+    "expected_issues": [
+      "missing_field"
+    ],
+    "invoice": {
+      "supplier_name": "Copperfield & Rye Ltd",
+      "invoice_number": null,
+      "invoice_date": "2026-08-20",
+      "due_date": "2026-09-19",
+      "currency": "GBP",
+      "line_items": [
+        {
+          "description": "Pallet delivery, zone 2",
+          "quantity": 23,
+          "unit_price": 132.4,
+          "amount": 3045.2
+        },
+        {
+          "description": "Storage crate, 60 litre",
+          "quantity": 19,
+          "unit_price": 21.15,
+          "amount": 401.85
+        }
+      ],
+      "subtotal": 3447.05,
+      "tax_rate_percent": 20,
+      "tax_amount": 689.41,
+      "total": 4136.46
+    }
+  },
+  {
+    "file": "invoice_21.pdf",
+    "scanned": false,
+    "expected_issues": [
+      "missing_field"
+    ],
+    "invoice": {
+      "supplier_name": "Bluepeak Office Supplies",
+      "invoice_number": null,
+      "invoice_date": "2026-08-29",
+      "due_date": "2026-09-28",
+      "currency": "INR",
+      "line_items": [
+        {
+          "description": "Team lunch, per person",
+          "quantity": 8,
+          "unit_price": 18.25,
+          "amount": 146.0
+        },
+        {
+          "description": "Storage crate, 60 litre",
+          "quantity": 2,
+          "unit_price": 21.15,
+          "amount": 42.3
+        }
+      ],
+      "subtotal": 188.3,
+      "tax_rate_percent": 18,
+      "tax_amount": 33.89,
+      "total": 222.19
+    }
+  },
+  {
+    "file": "invoice_22.pdf",
+    "scanned": false,
+    "expected_issues": [
+      "date_order"
+    ],
+    "invoice": {
+      "supplier_name": "Northwind Harbour Logistics",
+      "invoice_number": "NO-2026777",
+      "invoice_date": "2026-09-07",
+      "due_date": "2026-08-29",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Cordless drill set",
+          "quantity": 13,
+          "unit_price": 96.9,
+          "amount": 1259.7
+        },
+        {
+          "description": "A4 paper, box of 5 reams",
+          "quantity": 2,
+          "unit_price": 24.5,
+          "amount": 49.0
+        },
+        {
+          "description": "Safety gloves, pair",
+          "quantity": 16,
+          "unit_price": 7.35,
+          "amount": 117.6
+        },
+        {
+          "description": "Team lunch, per person",
+          "quantity": 3,
+          "unit_price": 18.25,
+          "amount": 54.75
+        }
+      ],
+      "subtotal": 1481.05,
+      "tax_rate_percent": 8,
+      "tax_amount": 118.48,
+      "total": 1599.53
+    }
+  },
+  {
+    "file": "invoice_23.pdf",
+    "scanned": false,
+    "expected_issues": [
+      "duplicate"
+    ],
+    "invoice": {
+      "supplier_name": "Bluepeak Office Supplies",
+      "invoice_number": "BL-2026000",
+      "invoice_date": "2026-03-02",
+      "due_date": "2026-04-01",
+      "currency": "INR",
+      "line_items": [
+        {
+          "description": "Wireless keyboard",
+          "quantity": 18,
+          "unit_price": 45.75,
+          "amount": 823.5
+        },
+        {
+          "description": "Monthly equipment rental",
+          "quantity": 4,
+          "unit_price": 310.0,
+          "amount": 1240.0
+        },
+        {
+          "description": "A4 paper, box of 5 reams",
+          "quantity": 12,
+          "unit_price": 24.5,
+          "amount": 294.0
+        },
+        {
+          "description": "Safety gloves, pair",
+          "quantity": 19,
+          "unit_price": 7.35,
+          "amount": 139.65
+        }
+      ],
+      "subtotal": 2497.15,
+      "tax_rate_percent": 18,
+      "tax_amount": 449.49,
+      "total": 2946.64
+    }
+  },
+  {
+    "file": "invoice_24.jpg",
+    "scanned": true,
+    "expected_issues": [
+      "duplicate"
+    ],
+    "invoice": {
+      "supplier_name": "Tamarind Lane Catering",
+      "invoice_number": "TA-2026111",
+      "invoice_date": "2026-03-29",
+      "due_date": "2026-04-28",
+      "currency": "SGD",
+      "line_items": [
+        {
+          "description": "Storage crate, 60 litre",
+          "quantity": 2,
+          "unit_price": 21.15,
+          "amount": 42.3
+        },
+        {
+          "description": "Monthly equipment rental",
+          "quantity": 8,
+          "unit_price": 310.0,
+          "amount": 2480.0
+        }
+      ],
+      "subtotal": 2522.3,
+      "tax_rate_percent": 9,
+      "tax_amount": 227.01,
+      "total": 2749.31
+    }
+  }
+]

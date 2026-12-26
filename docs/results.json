@@ -1,0 +1,702 @@
+{
+  "fast_model_only": {
+    "invoices": 24,
+    "values_correct": 518,
+    "values_total": 520,
+    "problems_caught": 10,
+    "problems_total": 10,
+    "clean_sent_to_review": 1,
+    "clean_total": 14,
+    "approved_with_a_wrong_value": 0,
+    "second_reads": 0,
+    "median_seconds": 3.79,
+    "cost_usd_per_100_invoices": 0.033,
+    "details": [
+      {
+        "file": "invoice_01.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000324,
+        "seconds": 4.73
+      },
+      {
+        "file": "invoice_02.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.00029,
+        "seconds": 5.61
+      },
+      {
+        "file": "invoice_03.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000366,
+        "seconds": 5.6
+      },
+      {
+        "file": "invoice_04.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000281,
+        "seconds": 5.5
+      },
+      {
+        "file": "invoice_05.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000283,
+        "seconds": 3.23
+      },
+      {
+        "file": "invoice_06.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000309,
+        "seconds": 2.99
+      },
+      {
+        "file": "invoice_07.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000355,
+        "seconds": 4.18
+      },
+      {
+        "file": "invoice_08.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000302,
+        "seconds": 2.88
+      },
+      {
+        "file": "invoice_09.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000294,
+        "seconds": 2.85
+      },
+      {
+        "file": "invoice_10.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000317,
+        "seconds": 2.81
+      },
+      {
+        "file": "invoice_11.jpg",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000399,
+        "seconds": 4.78
+      },
+      {
+        "file": "invoice_12.jpg",
+        "status": "needs_review",
+        "expected_issues": [],
+        "found_issues": [
+          "total_mismatch"
+        ],
+        "wrong_values": [
+          "invoice_number",
+          "total"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000346,
+        "seconds": 5.03
+      },
+      {
+        "file": "invoice_13.jpg",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.00043,
+        "seconds": 7.27
+      },
+      {
+        "file": "invoice_14.jpg",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000352,
+        "seconds": 4.97
+      },
+      {
+        "file": "invoice_15.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "total_mismatch"
+        ],
+        "found_issues": [
+          "total_mismatch"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000299,
+        "seconds": 2.64
+      },
+      {
+        "file": "invoice_16.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "total_mismatch"
+        ],
+        "found_issues": [
+          "total_mismatch"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000309,
+        "seconds": 2.83
+      },
+      {
+        "file": "invoice_17.jpg",
+        "status": "needs_review",
+        "expected_issues": [
+          "total_mismatch"
+        ],
+        "found_issues": [
+          "total_mismatch"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000452,
+        "seconds": 6.9
+      },
+      {
+        "file": "invoice_18.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "line_math"
+        ],
+        "found_issues": [
+          "line_math"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000352,
+        "seconds": 4.58
+      },
+      {
+        "file": "invoice_19.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "line_math"
+        ],
+        "found_issues": [
+          "line_math"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000332,
+        "seconds": 3.4
+      },
+      {
+        "file": "invoice_20.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "missing_field"
+        ],
+        "found_issues": [
+          "missing_field"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000288,
+        "seconds": 3.23
+      },
+      {
+        "file": "invoice_21.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "missing_field"
+        ],
+        "found_issues": [
+          "missing_field"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000287,
+        "seconds": 2.78
+      },
+      {
+        "file": "invoice_22.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "date_order"
+        ],
+        "found_issues": [
+          "date_order"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000332,
+        "seconds": 3.12
+      },
+      {
+        "file": "invoice_23.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "duplicate"
+        ],
+        "found_issues": [
+          "duplicate"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000329,
+        "seconds": 3.16
+      },
+      {
+        "file": "invoice_24.jpg",
+        "status": "needs_review",
+        "expected_issues": [
+          "duplicate"
+        ],
+        "found_issues": [
+          "duplicate"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000325,
+        "seconds": 5.49
+      }
+    ]
+  },
+  "with_second_read": {
+    "invoices": 24,
+    "values_correct": 520,
+    "values_total": 520,
+    "problems_caught": 10,
+    "problems_total": 10,
+    "clean_sent_to_review": 0,
+    "clean_total": 14,
+    "approved_with_a_wrong_value": 0,
+    "second_reads": 9,
+    "median_seconds": 5.28,
+    "cost_usd_per_100_invoices": 0.239,
+    "details": [
+      {
+        "file": "invoice_01.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000359,
+        "seconds": 17.34
+      },
+      {
+        "file": "invoice_02.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000275,
+        "seconds": 3.99
+      },
+      {
+        "file": "invoice_03.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000373,
+        "seconds": 6.72
+      },
+      {
+        "file": "invoice_04.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000286,
+        "seconds": 4.98
+      },
+      {
+        "file": "invoice_05.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000288,
+        "seconds": 2.67
+      },
+      {
+        "file": "invoice_06.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000309,
+        "seconds": 3.41
+      },
+      {
+        "file": "invoice_07.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000284,
+        "seconds": 3.0
+      },
+      {
+        "file": "invoice_08.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.00029,
+        "seconds": 5.8
+      },
+      {
+        "file": "invoice_09.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000362,
+        "seconds": 3.38
+      },
+      {
+        "file": "invoice_10.pdf",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000328,
+        "seconds": 3.3
+      },
+      {
+        "file": "invoice_11.jpg",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000393,
+        "seconds": 5.67
+      },
+      {
+        "file": "invoice_12.jpg",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna",
+          "gpt-5.6-terra"
+        ],
+        "cost_usd": 0.0072,
+        "seconds": 9.36
+      },
+      {
+        "file": "invoice_13.jpg",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000416,
+        "seconds": 6.17
+      },
+      {
+        "file": "invoice_14.jpg",
+        "status": "approved",
+        "expected_issues": [],
+        "found_issues": [],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000345,
+        "seconds": 7.39
+      },
+      {
+        "file": "invoice_15.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "total_mismatch"
+        ],
+        "found_issues": [
+          "total_mismatch"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna",
+          "gpt-5.6-terra"
+        ],
+        "cost_usd": 0.005003,
+        "seconds": 4.41
+      },
+      {
+        "file": "invoice_16.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "total_mismatch"
+        ],
+        "found_issues": [
+          "total_mismatch"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna",
+          "gpt-5.6-terra"
+        ],
+        "cost_usd": 0.005349,
+        "seconds": 4.98
+      },
+      {
+        "file": "invoice_17.jpg",
+        "status": "needs_review",
+        "expected_issues": [
+          "total_mismatch"
+        ],
+        "found_issues": [
+          "total_mismatch"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna",
+          "gpt-5.6-terra"
+        ],
+        "cost_usd": 0.006845,
+        "seconds": 8.7
+      },
+      {
+        "file": "invoice_18.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "line_math"
+        ],
+        "found_issues": [
+          "line_math"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna",
+          "gpt-5.6-terra"
+        ],
+        "cost_usd": 0.006478,
+        "seconds": 5.94
+      },
+      {
+        "file": "invoice_19.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "line_math"
+        ],
+        "found_issues": [
+          "line_math"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna",
+          "gpt-5.6-terra"
+        ],
+        "cost_usd": 0.005782,
+        "seconds": 5.23
+      },
+      {
+        "file": "invoice_20.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "missing_field"
+        ],
+        "found_issues": [
+          "missing_field"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna",
+          "gpt-5.6-terra"
+        ],
+        "cost_usd": 0.005029,
+        "seconds": 5.77
+      },
+      {
+        "file": "invoice_21.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "missing_field"
+        ],
+        "found_issues": [
+          "missing_field"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna",
+          "gpt-5.6-terra"
+        ],
+        "cost_usd": 0.00499,
+        "seconds": 4.66
+      },
+      {
+        "file": "invoice_22.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "date_order"
+        ],
+        "found_issues": [
+          "date_order"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna",
+          "gpt-5.6-terra"
+        ],
+        "cost_usd": 0.005681,
+        "seconds": 5.76
+      },
+      {
+        "file": "invoice_23.pdf",
+        "status": "needs_review",
+        "expected_issues": [
+          "duplicate"
+        ],
+        "found_issues": [
+          "duplicate"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000336,
+        "seconds": 3.5
+      },
+      {
+        "file": "invoice_24.jpg",
+        "status": "needs_review",
+        "expected_issues": [
+          "duplicate"
+        ],
+        "found_issues": [
+          "duplicate"
+        ],
+        "wrong_values": [],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "cost_usd": 0.000345,
+        "seconds": 5.33
+      }
+    ]
+  }
+}

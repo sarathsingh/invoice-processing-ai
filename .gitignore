@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+data/
+*.db
+*.xlsx
+# The lock file records the package mirror used on the build machine.
+uv.lock
